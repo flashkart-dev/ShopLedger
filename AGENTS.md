@@ -14,7 +14,7 @@ Run `npm install` to install dependencies, then `npm start` to launch the server
 
 There is no build command configured.
 
-`npm test` currently exits with an error because no test suite is configured; do not treat it as a passing check.
+`npm test` runs the automated tests with Node's built-in test runner.
 
 ## Code Style and Naming
 
@@ -26,11 +26,7 @@ No formatter or linter is configured, so keep changes consistent with nearby fil
 
 ## Testing
 
-The repository does not currently include automated tests or a configured test framework.
-
 For changes, run `npm start` and exercise the affected route or browser flow locally; include reproducible manual checks in the pull request.
-
-If adding tests, establish a test framework and update the `test` script so contributors can run the checks with `npm test`.
 
 ## Commits and Pull Requests
 
